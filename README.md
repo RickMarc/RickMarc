@@ -24,6 +24,24 @@ Estudante de **Engenharia da Computação** e entusiasta de desenvolvimento **Fu
 
 ---
 
+<p align="left">
+  <img 
+    align="left" 
+    height="180" 
+    src="https://github-readme-streak-stats.herokuapp.com/?user=RickMarc&theme=tokyonight&locale=pt_BR" 
+    alt="GitHub Streak" 
+  />
+  <img 
+    align="left" 
+    height="180" 
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RickMarc&theme=tokyonight" 
+    alt="Linguagens mais usadas" 
+  />
+</p>
+
+<br clear="left"/>
+
+---
 ### 📫 Onde me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-marculino/)
