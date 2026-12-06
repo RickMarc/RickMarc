@@ -45,4 +45,4 @@ Estudante de **Engenharia da Computação** e entusiasta de desenvolvimento **Fu
 ### 📫 Onde me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ricardo-marculino/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ricardomarcsantos@gmail.com?subject=Contato%20via%20GitHub)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=ricardomarcsantos@gmail.com&su=Contato%20via%20GitHub)
